@@ -53,5 +53,47 @@
 [![Top Langs](https://github-readme-stats.misshanya.ru/api/top-langs/?username=misshanya&layout=compact&theme=dracula)](#)
 
 <!--START_SECTION:waka-->
+**I'm a Night 🦉** 
+
+```text
+🌞 Morning                251 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.96 % 
+🌆 Daytime                1713 commits        ██████████░░░░░░░░░░░░░░░   40.65 % 
+🌃 Evening                1404 commits        ████████░░░░░░░░░░░░░░░░░   33.32 % 
+🌙 Night                  846 commits         █████░░░░░░░░░░░░░░░░░░░░   20.08 % 
+```
+📅 **I'm Most Productive on Friday** 
+
+```text
+Monday                   524 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
+Tuesday                  630 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.95 % 
+Wednesday                641 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.21 % 
+Thursday                 362 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 % 
+Friday                   757 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
+Saturday                 678 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.09 % 
+Sunday                   622 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Europe/Moscow
+
+💬 Programming Languages: 
+Go                       1 hr 34 mins        ██████████████░░░░░░░░░░░   57.37 % 
+Other                    26 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
+Markdown                 19 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.90 % 
+YAML                     14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.68 % 
+KDL                      6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
+
+🔥 Editors: 
+GoLand                   1 hr 7 mins         ██████████░░░░░░░░░░░░░░░   41.06 % 
+OpenCode                 1 hr 3 mins         ██████████░░░░░░░░░░░░░░░   38.59 % 
+Neovim                   33 mins             █████░░░░░░░░░░░░░░░░░░░░   20.35 % 
+
+💻 Operating System: 
+Linux                    2 hrs 43 mins       █████████████████████████   100.00 % 
+```
+
 
 <!--END_SECTION:waka-->
