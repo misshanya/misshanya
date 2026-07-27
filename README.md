@@ -53,24 +53,26 @@
 [![Top Langs](https://github-readme-stats.misshanya.ru/api/top-langs/?username=misshanya&layout=compact&theme=dracula)](#)
 
 <!--START_SECTION:waka-->
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-108%20hrs%2015%20mins-blue?style=flat)
+
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                251 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
-🌆 Daytime                1713 commits        ██████████░░░░░░░░░░░░░░░   40.63 % 
-🌃 Evening                1406 commits        ████████░░░░░░░░░░░░░░░░░   33.35 % 
-🌙 Night                  846 commits         █████░░░░░░░░░░░░░░░░░░░░   20.07 % 
+🌞 Morning                253 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
+🌆 Daytime                1743 commits        ██████████░░░░░░░░░░░░░░░   40.94 % 
+🌃 Evening                1414 commits        ████████░░░░░░░░░░░░░░░░░   33.22 % 
+🌙 Night                  847 commits         █████░░░░░░░░░░░░░░░░░░░░   19.90 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   524 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.43 % 
-Tuesday                  632 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
-Wednesday                641 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.20 % 
-Thursday                 362 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 % 
-Friday                   757 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
-Saturday                 678 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
-Sunday                   622 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.75 % 
+Monday                   526 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.36 % 
+Tuesday                  633 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.87 % 
+Wednesday                652 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
+Thursday                 368 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 % 
+Friday                   775 commits         █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
+Saturday                 679 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.95 % 
+Sunday                   624 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.66 % 
 ```
 
 
@@ -80,19 +82,44 @@ Sunday                   622 commits         ████░░░░░░░�
 🕑︎ Time Zone: Europe/Moscow
 
 💬 Programming Languages: 
-Go                       1 hr 2 mins         █████████████░░░░░░░░░░░░   51.27 % 
-Other                    26 mins             █████░░░░░░░░░░░░░░░░░░░░   21.55 % 
-Markdown                 19 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.88 % 
-YAML                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
-KDL                      5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.32 % 
+YAML                     1 hr 40 mins        ███████████░░░░░░░░░░░░░░   44.40 % 
+Go                       51 mins             ██████░░░░░░░░░░░░░░░░░░░   22.53 % 
+Markdown                 30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
+Other                    27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.08 % 
+Nix                      13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.11 % 
 
 🔥 Editors: 
-GoLand                   46 mins             █████████░░░░░░░░░░░░░░░░   37.89 % 
-OpenCode                 44 mins             █████████░░░░░░░░░░░░░░░░   36.05 % 
-Neovim                   31 mins             ███████░░░░░░░░░░░░░░░░░░   26.06 % 
+VS Code                  1 hr 14 mins        ████████░░░░░░░░░░░░░░░░░   32.74 % 
+GoLand                   46 mins             █████░░░░░░░░░░░░░░░░░░░░   20.46 % 
+Neovim                   46 mins             █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
+OpenCode                 39 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.32 % 
+Zed                      20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
 
 💻 Operating System: 
-Linux                    2 hrs 2 mins        █████████████████████████   100.00 % 
+Linux                    3 hrs 47 mins       █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 51 mins (22.54%)
+
+✍️ 569 lines written by AI, 202 lines written by hand (73.8% AI-written)
+
+🔤 314,004 Input Tokens, 31,176 Output Tokens
+
+💵 $1.19 Estimated AI Cost This Week
+
+🧠 4 AI Sessions, 21 AI Prompts
+
+Deepseek                 461 lines           █████████████████████░░░░   85.37 % 
+Opencode-Cli             79 lines            ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 73.8% of written lines came from AI
+📄 Detailed Prompter — average 918 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 43.1% of changed lines were hand-edited
 ```
 
 
